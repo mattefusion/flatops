@@ -183,7 +183,7 @@ Available styling:
    </style>
 ```
 
-# ufiformat
+# flatops
 If you have any questions, issues, or just want to let me know how you are using this library, feel free to create a [new issue](https://github.com/arimorty/sacn/issues/new) or add a comment in the [feedback issue](https://github.com/arimorty/sacn/issues/106) and let me know. All feedback is well appreciated!
 
 
