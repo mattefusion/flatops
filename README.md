@@ -12,16 +12,16 @@ Usage
 
 1. In your dependencies, add
     ```
-         compile 'com.github.arimorty:floatingsearchview:2.0.3'
+         compile 'com.github.arimorty:sacn:2.0.3'
     ```
-2. Add a FloatingSearchView to your view hierarchy, and make sure that it takes
+2. Add a sacn to your view hierarchy, and make sure that it takes
    up the full width and height of the screen
 3. Listen to query changes and provide suggestion items that implement SearchSuggestion
 
 **Example:**
 
 ```xml
-       <com.arlib.floatingsearchview.FloatingSearchView
+       <com.arlib.sacn.sacn
                 android:id="@+id/floating_search_view"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
@@ -37,7 +37,7 @@ Usage
 ```
 
 ```
-  mSearchView.setOnQueryChangeListener(new FloatingSearchView.OnQueryChangeListener() {
+  mSearchView.setOnQueryChangeListener(new sacn.OnQueryChangeListener() {
               @Override
               public void onSearchTextChanged(String oldQuery, final String newQuery) {
 
@@ -62,25 +62,25 @@ Add
 <table>
     <tr>
         <td>showHamburger</td>
-        <td><img src="https://github.com/arimorty/floatingsearchview/blob/develop/images/vf2oi.gif"/></td>       
+        <td><img src="https://github.com/arimorty/sacn/blob/develop/images/vf2oi.gif"/></td>       
     </tr>    
     <tr>
        <td>showSearch</td>
-       <td><img src="https://github.com/arimorty/floatingsearchview/blob/develop/images/vf91i.gif"/></td>        
+       <td><img src="https://github.com/arimorty/sacn/blob/develop/images/vf91i.gif"/></td>        
     <tr>
         <td>showHome</td>
-        <td><img src="https://github.com/arimorty/floatingsearchview/blob/develop/images/vf9cp.gif"/></td>       
+        <td><img src="https://github.com/arimorty/sacn/blob/develop/images/vf9cp.gif"/></td>       
     </tr>   
     <tr>
         <td>noLeftAction</td>
-        <td><img src="https://github.com/arimorty/floatingsearchview/blob/develop/images/vf2ii.gif"/></td>       
+        <td><img src="https://github.com/arimorty/sacn/blob/develop/images/vf2ii.gif"/></td>       
     </tr>
 </table>
 
 Listen to *hamburger* button clicks:
 ```
  mSearchView.setOnLeftMenuClickListener(
-        new FloatingSearchView.OnLeftMenuClickListener() { ...} );          
+        new sacn.OnLeftMenuClickListener() { ...} );          
 ```
 
 To quickly connect your **NavigationDrawer** to the *hamburger* button:
@@ -91,7 +91,7 @@ To quickly connect your **NavigationDrawer** to the *hamburger* button:
 Listen to home (back arrow) button clicks:
 ```
   mSearchView.setOnHomeActionClickListener(
-         new FloatingSearchView.OnHomeActionClickListener() { ... });       
+         new sacn.OnHomeActionClickListener() { ... });       
 ```
 
 <br/>
@@ -127,7 +127,7 @@ In the menu resource, set items' ```app:showAsAction="[insert one of the options
 
 Listen for item selections 
 ```  
-   mSearchView.setOnMenuItemClickListener(new FloatingSearchView.OnMenuItemClickListener() {
+   mSearchView.setOnMenuItemClickListener(new sacn.OnMenuItemClickListener() {
       @Override
       public void onMenuItemSelected(MenuItem item) {                  
             
@@ -140,13 +140,13 @@ Listen for item selections
 
 **Configure suggestion item:**
 
-First, implement [SearchSuggestion](https://github.com/arimorty/floatingsearchview/blob/master/library/src/main/java/com/arlib/floatingsearchview/suggestions/model/SearchSuggestion.java) 
+First, implement [SearchSuggestion](https://github.com/arimorty/sacn/blob/master/library/src/main/java/com/arlib/sacn/suggestions/model/SearchSuggestion.java) 
 
 *Optional*:
 
 Set a callback for when a given suggestion is bound to the suggestion list.
 
-For the history icons to show, you would need to implement this. You can refer [the sample project for more details](https://github.com/ericn37/floatingsearchview/blob/master/sample/src/main/java/com/arlib/floatingsearchviewdemo/MainActivity.java).
+For the history icons to show, you would need to implement this. You can refer [the sample project for more details](https://github.com/ericn37/sacn/blob/master/sample/src/main/java/com/arlib/sacndemo/MainActivity.java).
 ``` 
    mSearchView.setOnBindSuggestionCallback(new SearchSuggestionsAdapter.OnBindSuggestionCallback() {
             @Override
@@ -163,8 +163,8 @@ For the history icons to show, you would need to implement this. You can refer [
 
 **Styling:**
 
-<img src="https://github.com/arimorty/floatingsearchview/blob/develop/images/style_light.png" width="350"/>
-<img src="https://github.com/arimorty/floatingsearchview/blob/develop/images/style_dark.png" width="350"/>
+<img src="https://github.com/arimorty/sacn/blob/develop/images/style_light.png" width="350"/>
+<img src="https://github.com/arimorty/sacn/blob/develop/images/style_dark.png" width="350"/>
 
 Available styling:
 
@@ -183,8 +183,8 @@ Available styling:
    </style>
 ```
 
-### Are you using this library?
-If you have any questions, issues, or just want to let me know how you are using this library, feel free to create a [new issue](https://github.com/arimorty/floatingsearchview/issues/new) or add a comment in the [feedback issue](https://github.com/arimorty/floatingsearchview/issues/106) and let me know. All feedback is well appreciated!
+# sacn
+If you have any questions, issues, or just want to let me know how you are using this library, feel free to create a [new issue](https://github.com/arimorty/sacn/issues/new) or add a comment in the [feedback issue](https://github.com/arimorty/sacn/issues/106) and let me know. All feedback is well appreciated!
 
 
 License
